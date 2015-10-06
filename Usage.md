@@ -25,7 +25,6 @@ JQuery version:
            });
 
 client ought to check result['error']. If nothing happens, result['error'] will always be null otherwise 
-
 there will be a json object which indicates what happened.
 
 
