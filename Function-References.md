@@ -3,6 +3,8 @@ API References
 
 ### Tenant API
 
+##### &nbsp; url: http://server-url/openapi/tenant
+
 #### &nbsp; Login
 
 > format: {"method": "Login", "params":[userid, password], "id": 1}
