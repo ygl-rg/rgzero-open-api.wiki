@@ -48,7 +48,7 @@ Data Type References
 
 > "trackerid": string,
 
-> "gps_time": string, time format "yyyy-mm-ddTHH:MM:ssZ",
+> "gps_time": string, time format "yyyy-MM-ddTHH:mm:ssZ",
 
 > "trace_valid": bool true -> gps data is valid otherwise invalid,
 
@@ -73,5 +73,4 @@ Data Type References
 > }
 
 &nbsp; Tracker Event has many missing fields. Fields availability depends upon trackers.
-
 
