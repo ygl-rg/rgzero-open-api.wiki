@@ -3,7 +3,7 @@ API References
 
 ### Tenant API
 
-##### &nbsp; url: http://server-url/openapi/tenant
+##### &nbsp; url: http://server-url/openapi/tenant for http, "id" is always 1
 
 #### &nbsp; Login
 
